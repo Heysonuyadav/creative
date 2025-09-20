@@ -1,0 +1,330 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f9f9f9;
+}
+
+/* Navbar */
+.nav {
+  position: absolute;
+  top: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #292828;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: antiquewhite;
+  padding: 0 35px;
+}
+
+.searchbar {
+  width: 150px;
+  height: 32px;
+  display: flex;
+  align-items: center;
+  border-radius: 20px;
+  background-color: antiquewhite;
+  padding-left: 10px;
+}
+
+.searchbar h3 {
+  color: gray;
+  font-size: 14px;
+}
+
+.noavnow1 {
+  display: flex;
+  align-items: center;
+  font-size: 19px;
+  gap: 28px;
+}
+
+.noavnow1 h2 {
+  font-weight: 400;
+}
+
+.navnow img {
+  width: 100px;
+}
+
+/* Secondary Nav */
+.navnow2 {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 70px;
+  padding: 20px;
+}
+
+.navnow2 h4 {
+  color: #303030;
+}
+
+.navnow3 {
+  margin-left: auto;
+}
+
+.navnow3 button {
+  color: #727272;
+  border: 1px solid #f6f0e8;
+  width: 90px;
+  height: 30px;
+  border-radius: 5px;
+  background-color: rgba(250, 254, 254, 0.15);
+}
+
+/* Hero Section */
+.navnow4 {
+  display: flex;
+  align-items: center;
+  width: 55%;
+  padding: 0 40px;
+}
+
+.navnow4 h2 {
+  font-size: 40px;
+  font-family: 'Franklin Gothic Medium', Arial, sans-serif;
+}
+
+.navnow4 button {
+  width: 170px;
+  height: 35px;
+  border-radius: 5px;
+  margin-left: 20px;
+}
+
+.navnow5 {
+  background-color: #292828;
+  color: azure;
+}
+
+/* Cards */
+.card, .card1 {
+  border-radius: 10px;
+  background-color: #fafafa;
+  overflow: hidden;
+}
+
+.card {
+  margin-left: 58%;
+  width: 235px;
+  height: 320px;
+}
+
+.card img {
+  width: 100%;
+  height: 260px;
+  object-fit: cover;
+}
+
+.card h2 {
+  font-size: 14px;
+  padding: 5px;
+}
+
+.card1 {
+  margin-top: -20%;
+  margin-left: 79%;
+  width: 285px;
+  height: 350px;
+}
+
+.card1 img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+}
+
+.card1 h2 {
+  font-size: 15px;
+  padding: 4px;
+}
+
+/* Text Section */
+.navnow6 {
+  padding: 20px;
+  font-size: 19px;
+  width: 55%;
+}
+
+.navnow7a {
+  display: flex;
+  justify-content: space-evenly;
+  gap: 10px;
+  padding: 20px;
+  font-size: 19px;
+  width: 55%;
+}
+
+.navnow7a button {
+  min-width: 110px;
+  color: #070808;
+  background-color: #d6d6d6;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+/* Layouts */
+.aaa {
+  display: flex;
+}
+
+.aaa p {
+  padding: 0 30px;
+}
+
+.sss {
+  display: flex;
+  gap: 10px;
+  padding: 10px 30px;
+}
+
+.sss h6 {
+  color: #1b6eec;
+}
+
+.ddd {
+  display: flex;
+  gap: 10px;
+  padding: 10px 20px;
+}
+
+/* Media Section */
+.fff {
+  display: flex;
+  width: 100%;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.fff img {
+  width: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Info Section */
+.ggg {
+  font-size: 20px;
+  margin: 5% 0 10px;
+  padding: 10px 40px;
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+}
+
+
+
+/* Articles */
+.jjj {
+  margin: 10px 20px;
+  width: 75%;
+}
+
+.jjj h2 {
+  font-size: 30px;
+  font-weight: 600;
+}
+
+.jjj h6 {
+  font-size: 18px;
+}
+
+.kkk h1 {
+  font-size: 50px;
+  margin-left: 10px;
+}
+
+.kkk h2 {
+  margin-left: 10px;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+/* Photos */
+.photo {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px;
+  gap: 15px;
+}
+
+.photo div {
+  width: 335px;
+  height: 500px;
+  overflow: hidden;
+  border-radius: 10px;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 1s ease;
+}
+
+.photo img:hover {
+  transform: scale(1.2);
+}
+
+/* Sponsors */
+.lapa {
+  margin-left: 20px;
+  font-size: 50px;
+}
+
+.sponser {
+  display: flex;
+  justify-content: space-between;
+  font-size: 55px;
+  padding: 10px 20px;
+}
+
+.sponser > div {
+  width: 300px;
+  height: 330px;
+}
+
+/* Footer */
+.last {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 300px;
+}
+
+.last1, .last2, .last3 {
+  background-color: transparent;
+}
+
+.last3 a {
+  font-size: 30px;
+  margin: 10px 5px;
+  display: block;
+}
+
+.last3 p {
+  margin: 50% 5px 0;
+}
+
+.last21, .last22, .last23, .last24 {
+  margin: 10% 0 0 75px;
+  width: 250px;
+  height: 55px;
+  border-radius: 10px;
+  background-color: rgba(255, 228, 196, 0.1);
+  padding: 0 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
